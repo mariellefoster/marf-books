@@ -31,16 +31,13 @@
 - Nancy Kress: Yesterday's Kin
 - José-Louis Bocquet: Josephine Baker
 - Lin Manuel Miranda: Hamilton, the screenplay
-- Marjane Satrapi: Persopolis
 - N. K. Jemisin: The Shadowed Sun
 - China Miéville: The Scar
 - Annalee Newitz: Autonomous
 - Mary Roach: Packing for Mars
-- Kate Griffen: A Madness of Angels
 - Sabaa Tahir: An Ember in the Ashes
 - John W. Diers: Twin Cities by Trolley
 - The People's Future of the United States
-- Kelly Link: Magic for Beginners
 - Michael Chabon: The Yiddish Policemen's Union
 - Mieko Kawakami: Breasts and Eggs
 - Roman Mars: The 99% Invisible City
@@ -53,3 +50,23 @@
 - Maria Dahvana Headley: Beowulf
 - Zitkala-Sa: American Indian Stories
 - Der Vogel Gott
+- Professional Baking
+- Kyla Schuller: The Trouble with White Women
+- Isabel Wilkerson: Caste
+- Seth Dickinson: The Monster Baru Cormorant
+- Charlie Jane Anders: Never Say You Can't Survive
+- Django Wexler: Hard Reboot
+- Nalo Hopkinson: Clapback
+- Nnedi Okorafor: The Black Pages
+- Nisi Shawl: 2043...(A Merman I Should Turn to Be)
+- C. T. Rwizi: These Alien Skies
+- Richard Rothstein: The Color of Law: A Forgotten History of How Our Government Segregated America
+- Charlie Jane Anders: The City In The Middle Of The Night
+- Mary Robinette Kowal: The Fated Sky
+- Mary Robinette Kowal: The Relentless Moon
+- Lois McMaster Bujold: Cordelias Ehre
+- Richard Rothstein: The Color of Law
+
+## Future
+- Randall Hyde: Write Great Code, Volume 2: Thinking Low-Level, Writing High-Level
+
