@@ -1491,6 +1491,7 @@ Books I've read starting September 2016. I learned to read before this, but I di
 - KC Davis: How to Keep House While Drowning
 
 ## June 2026
+(9 this month, 51 YTD)
 - Jim C. Hines: Terminal Alliance
 - Jim C. Hines: Terminal Uprising
 - Jim C. Hines: Terminal Peace
@@ -1502,6 +1503,7 @@ Books I've read starting September 2016. I learned to read before this, but I di
 - Lillian Frances: FBFCB
 
 ## July 2026
+(7 this month, 58 YTD)
 - Stina Leicht: Persephone Station
 - Judy Simone: Aspergirls
 - Freya Marske: Cinder House
@@ -1511,32 +1513,33 @@ Books I've read starting September 2016. I learned to read before this, but I di
 - Amy Chaplin: Whole Food Cooking Every Day
 
 ## August 2026
+(8 this month, 64 YTD)
 - Stephanie Burgis: Wooing the Witch Queen
 - Julie Leong: The Teller of Small Fortunes
 - S. L. Huang: The Language of Liars
 - Kasia Urbaniak: Unbound
 - Shannon Chakraborty: The Tapestry of Fate
 - Jenara Nuremburg: Divergent Mind
+- Barbara Truelove: Of Monsters and Mainframes
+- Fonda Lee: The Last Contract of Isako
+
+## September 2026
+(6 this month, 70 YTD)
+- Dana Hawkins: My Girlfriend is Not the Father
+- Cathy Pegau: Rulebreaker
+- Mob: Delicious Air Fryer
+- Freya Marske: Cinder House
+- Amy Chaplin: Whole Food Cooking Every Day
+- C. Thi Nguyen: The Score
+
+## October 2026
+(3 this month, 73 YTD)
+- Olivia Waite: The Care and Feeding of Waspish Widows
+- Cohen and Bradford: Influence Without Authority
+- Harriet Lerner: The Dance of Intimacy
 - 
+
 
 ## Next
 (already acquired)
-- Professional Baking
-- Kyla Schuller: The Trouble with White Women
-- Isabel Wilkerson: Caste
-- Seth Dickinson: The Monster Baru Cormorant
-- Charlie Jane Anders: Never Say You Can't Survive
-- Django Wexler: Hard Reboot
-- Nalo Hopkinson: Clapback
-- Nnedi Okorafor: The Black Pages
-- Nisi Shawl: 2043...(A Merman I Should Turn to Be)
-- C. T. Rwizi: These Alien Skies
-- Richard Rothstein: The Color of Law: A Forgotten History of How Our Government Segregated America
-- Charlie Jane Anders: The City In The Middle Of The Night
-- Mary Robinette Kowal: The Fated Sky
-- Mary Robinette Kowal: The Relentless Moon
-- Lois McMaster Bujold: Cordelias Ehre
-- Richard Rothstein: The Color of Law
 
-## Future
-- Randall Hyde: Write Great Code, Volume 2: Thinking Low-Level, Writing High-Level
