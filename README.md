@@ -1537,7 +1537,19 @@ Books I've read starting September 2016. I learned to read before this, but I di
 - Olivia Waite: The Care and Feeding of Waspish Widows
 - Cohen and Bradford: Influence Without Authority
 - Harriet Lerner: The Dance of Intimacy
-- 
+
+## November 2026
+(10 this month, 83 YTD)
+- Dr. Robin Stern: The Gaslight Effect
+- Ashley Herring Blake: Dream on Ramona Riley
+- Olivia Waite: The Hellion's Waltz
+- Melissa Febos: Body Work
+- Maggie Nelson: The Slicks
+- Sara Ahmed: The Killjoy's Handboo
+- Julia Cameron: The Artist's Way
+- Sheri Tepper: Grass
+- Harriet Lerner: The Dance of Fear
+- Jo Walton: Tooth and Claw 
 
 
 ## Next
